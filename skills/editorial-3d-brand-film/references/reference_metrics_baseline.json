@@ -1,0 +1,402 @@
+{
+  "C-yZlQXN3rQ": {
+    "visual": {
+      "video": "C-yZlQXN3rQ.mp4",
+      "resolution": "1080x1920",
+      "fps": 30.002,
+      "duration_s": 13.999,
+      "total_frames": 420,
+      "hard_cut_times_s": [
+        0.333,
+        5.0,
+        6.733,
+        7.133
+      ],
+      "hard_cut_frames": [
+        10,
+        150,
+        202,
+        214
+      ],
+      "shot_durations_s": [
+        0.333,
+        4.666,
+        1.733,
+        0.4,
+        6.866
+      ],
+      "avg_shot_duration_s": 2.8,
+      "all_transition_peak_times_s": [
+        0.333,
+        0.733,
+        1.067,
+        1.4,
+        1.933,
+        2.267,
+        2.6,
+        2.933,
+        3.333,
+        3.933,
+        4.266,
+        4.6,
+        5.0,
+        5.333,
+        5.666,
+        6.266,
+        6.733,
+        7.133,
+        7.466,
+        7.799,
+        8.133,
+        8.466,
+        8.799,
+        9.333,
+        9.733,
+        10.199,
+        10.533,
+        10.866,
+        11.199,
+        11.533,
+        11.866,
+        12.199,
+        12.532
+      ],
+      "mean_motion_mae": 2.72
+    },
+    "audio": {
+      "duration_s": 14.033,
+      "ebur128_summary": [
+        "I:         -18.7 LUFS",
+        "Threshold: -29.8 LUFS",
+        "LRA:         3.8 LU",
+        "Threshold: -39.4 LUFS"
+      ],
+      "median_dbfs": -26.6,
+      "peak_dbfs": -11.3,
+      "pause_threshold_dbfs": -40.6,
+      "pauses": [
+        {
+          "start_s": 0.03,
+          "end_s": 0.42,
+          "dur_s": 0.4
+        },
+        {
+          "start_s": 12.78,
+          "end_s": 13.03,
+          "dur_s": 0.25
+        },
+        {
+          "start_s": 13.05,
+          "end_s": 14.0,
+          "dur_s": 0.95
+        }
+      ],
+      "top_bpm_candidates": [
+        {
+          "bpm": 72.1,
+          "strength": 0.192
+        },
+        {
+          "bpm": 77.1,
+          "strength": 0.192
+        },
+        {
+          "bpm": 97.0,
+          "strength": 0.158
+        },
+        {
+          "bpm": 102.3,
+          "strength": 0.155
+        },
+        {
+          "bpm": 90.7,
+          "strength": 0.152
+        }
+      ],
+      "strong_onset_times_s": [
+        0.45,
+        0.63,
+        0.89,
+        1.07,
+        1.35,
+        1.77,
+        1.96,
+        2.5,
+        3.02,
+        3.3,
+        3.53,
+        3.9,
+        4.68,
+        4.99,
+        5.61,
+        5.83,
+        6.72,
+        7.02,
+        7.21,
+        7.39,
+        7.74,
+        8.13,
+        8.52,
+        9.11,
+        10.02,
+        10.23,
+        10.66
+      ],
+      "onset_density_per_sec": 1.92,
+      "band_energy_ratio": {
+        "sub_bass_20_180Hz": 0.345,
+        "mid_voice_180_3500Hz": 0.494,
+        "high_air_3500_16000Hz": 0.018
+      }
+    }
+  },
+  "me3sFZCXxlg": {
+    "visual": {
+      "video": "me3sFZCXxlg.mp4",
+      "resolution": "1080x1920",
+      "fps": 30.001,
+      "duration_s": 15.933,
+      "total_frames": 478,
+      "hard_cut_times_s": [
+        0.9
+      ],
+      "hard_cut_frames": [
+        27
+      ],
+      "shot_durations_s": [
+        0.9,
+        15.033
+      ],
+      "avg_shot_duration_s": 7.966,
+      "all_transition_peak_times_s": [
+        0.9
+      ],
+      "mean_motion_mae": 1.25
+    },
+    "audio": {
+      "duration_s": 15.953,
+      "ebur128_summary": [
+        "I:         -21.4 LUFS",
+        "Threshold: -32.1 LUFS",
+        "LRA:         7.6 LU",
+        "Threshold: -41.6 LUFS"
+      ],
+      "median_dbfs": -28.6,
+      "peak_dbfs": -15.9,
+      "pause_threshold_dbfs": -42.6,
+      "pauses": [
+        {
+          "start_s": 0.03,
+          "end_s": 0.82,
+          "dur_s": 0.8
+        },
+        {
+          "start_s": 14.5,
+          "end_s": 15.93,
+          "dur_s": 1.43
+        }
+      ],
+      "top_bpm_candidates": [
+        {
+          "bpm": 119.7,
+          "strength": 0.185
+        },
+        {
+          "bpm": 97.0,
+          "strength": 0.184
+        },
+        {
+          "bpm": 130.8,
+          "strength": 0.166
+        },
+        {
+          "bpm": 160.7,
+          "strength": 0.156
+        },
+        {
+          "bpm": 89.3,
+          "strength": 0.124
+        }
+      ],
+      "strong_onset_times_s": [
+        1.29,
+        1.66,
+        1.91,
+        2.24,
+        2.75,
+        2.97,
+        3.21,
+        3.41,
+        3.67,
+        3.95,
+        4.73,
+        4.94,
+        5.24,
+        5.44,
+        5.8,
+        6.05,
+        6.73,
+        6.91,
+        7.18,
+        7.51,
+        7.69,
+        8.1,
+        8.32,
+        9.24,
+        9.46,
+        9.77,
+        10.18,
+        11.03,
+        11.34,
+        11.69,
+        11.93
+      ],
+      "onset_density_per_sec": 1.94,
+      "band_energy_ratio": {
+        "sub_bass_20_180Hz": 0.33,
+        "mid_voice_180_3500Hz": 0.652,
+        "high_air_3500_16000Hz": 0.017
+      }
+    }
+  },
+  "8ljNePgd7k4": {
+    "visual": {
+      "video": "8ljNePgd7k4.mp4",
+      "resolution": "2160x3840",
+      "fps": 30.0,
+      "duration_s": 22.267,
+      "total_frames": 668,
+      "hard_cut_times_s": [
+        0.2,
+        1.1,
+        2.767,
+        4.533,
+        12.067,
+        13.767,
+        22.1
+      ],
+      "hard_cut_frames": [
+        6,
+        33,
+        83,
+        136,
+        362,
+        413,
+        663
+      ],
+      "shot_durations_s": [
+        0.2,
+        0.9,
+        1.667,
+        1.767,
+        7.533,
+        1.7,
+        8.333,
+        0.167
+      ],
+      "avg_shot_duration_s": 2.783,
+      "all_transition_peak_times_s": [
+        0.2,
+        1.1,
+        2.767,
+        3.467,
+        4.533,
+        5.133,
+        6.733,
+        9.033,
+        12.067,
+        12.4,
+        13.767,
+        14.6,
+        15.767,
+        17.267,
+        18.9,
+        22.1
+      ],
+      "mean_motion_mae": 6.72
+    },
+    "audio": {
+      "duration_s": 22.273,
+      "ebur128_summary": [
+        "I:         -17.4 LUFS",
+        "Threshold: -27.4 LUFS",
+        "LRA:         2.1 LU",
+        "Threshold: -37.4 LUFS"
+      ],
+      "median_dbfs": -21.9,
+      "peak_dbfs": -12.0,
+      "pause_threshold_dbfs": -35.9,
+      "pauses": [],
+      "top_bpm_candidates": [
+        {
+          "bpm": 85.2,
+          "strength": 0.071
+        },
+        {
+          "bpm": 108.2,
+          "strength": 0.059
+        },
+        {
+          "bpm": 71.2,
+          "strength": -0.009
+        },
+        {
+          "bpm": 144.2,
+          "strength": -0.025
+        },
+        {
+          "bpm": 125.0,
+          "strength": -0.025
+        }
+      ],
+      "strong_onset_times_s": [
+        0.26,
+        0.58,
+        0.89,
+        1.45,
+        2.22,
+        2.68,
+        3.06,
+        3.35,
+        3.71,
+        3.97,
+        4.26,
+        4.61,
+        4.81,
+        4.98,
+        5.16,
+        5.47,
+        5.64,
+        5.86,
+        6.21,
+        6.41,
+        6.65,
+        6.95,
+        7.15,
+        7.48,
+        7.8,
+        8.35,
+        9.26,
+        9.43,
+        9.69,
+        9.98,
+        10.2,
+        10.53,
+        11.72,
+        12.19,
+        12.37,
+        12.67,
+        12.95,
+        13.19,
+        13.67,
+        13.94
+      ],
+      "onset_density_per_sec": 2.78,
+      "band_energy_ratio": {
+        "sub_bass_20_180Hz": 0.054,
+        "mid_voice_180_3500Hz": 0.922,
+        "high_air_3500_16000Hz": 0.017
+      }
+    }
+  }
+}

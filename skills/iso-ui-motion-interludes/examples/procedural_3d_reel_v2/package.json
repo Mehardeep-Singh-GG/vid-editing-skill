@@ -1,0 +1,25 @@
+{
+  "name": "new-vid-property-check-reel",
+  "version": "1.0.0",
+  "description": "Token Dene Se Pehle Yeh 4 Websites Check Kar Lo — 9:16 WebGL + Editorial Motion Reel",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "stills": "node stills.mjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.538",
+    "@remotion/cli": "^4.0.538",
+    "@remotion/google-fonts": "^4.0.538",
+    "@remotion/paths": "^4.0.538",
+    "@remotion/renderer": "^4.0.538",
+    "@types/react": "^19.3.0",
+    "@types/three": "^0.186.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.538",
+    "three": "^0.186.1",
+    "typescript": "^7.0.2"
+  }
+}

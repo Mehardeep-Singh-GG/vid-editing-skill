@@ -1,0 +1,22 @@
+{
+  "id": "DgIEwAjxB4c",
+  "uploader": "Chandigarhfinest",
+  "channel": "chandigarhfinest",
+  "duration_s": null,
+  "fps": 25.0,
+  "resolution": "1080x1920",
+  "like_count": 371,
+  "comment_count": 12,
+  "scene_cut_times_s": [],
+  "scene_cut_count": 0,
+  "ebur128_summary": [
+    "Integrated loudness:",
+    "I:         -14.2 LUFS",
+    "Threshold: -24.3 LUFS",
+    "",
+    "Loudness range:",
+    "LRA:         4.5 LU",
+    "Threshold: -34.3 LUFS",
+    "LRA low:   -17.2 LUFS"
+  ]
+}

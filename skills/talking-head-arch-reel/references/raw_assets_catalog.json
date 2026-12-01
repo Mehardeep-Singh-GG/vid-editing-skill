@@ -1,0 +1,402 @@
+{
+  "inputDir": "./assets",
+  "limit": 50,
+  "totalVideoCount": 17,
+  "truncated": false,
+  "ignoredFiles": [
+    "./assets/video_20260827_115401.mp4.download/Info.plist"
+  ],
+  "videos": [
+    {
+      "path": "./assets/drive-download-20261115T175245Z-1-001/video_20260827_112804.mp4",
+      "sizeBytes": 38006773,
+      "sha256": "31270ddd14a145eaa493b7d216d6888f8a8ccba2ea6ee3aeefa72af325440daa",
+      "durationSec": 9.885889,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "26640000/889733",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -13.4,
+          "lra_lu": 2.3,
+          "peak_dbfs": -1.9
+        }
+      }
+    },
+    {
+      "path": "./assets/drive-download-20261115T175245Z-1-001/video_20260827_113233.mp4",
+      "sizeBytes": 26197790,
+      "sha256": "d35571efdef2cd911abb64117258fb8328377c966d7007355021349b8879b514",
+      "durationSec": 6.7999,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "3672000/122399",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -17.5,
+          "lra_lu": 1.2,
+          "peak_dbfs": -4.0
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_111035.mp4",
+      "sizeBytes": 31704764,
+      "sha256": "94d8ea12c040d4e0c28c3d12931190e7d092d3d9787cf0df6661e242f306c2be",
+      "durationSec": 8.132833,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "1830000/60997",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -16.0,
+          "lra_lu": 3.3,
+          "peak_dbfs": -2.0
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_111824.mp4",
+      "sizeBytes": 39259834,
+      "sha256": "5298dc0b39e09946ec74e86ba93e8e66efd58bff33ee139325235b0fa7e9cbc6",
+      "durationSec": 10.099811,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "27270000/908983",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -16.6,
+          "lra_lu": 1.8,
+          "peak_dbfs": -2.5
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_112734.mp4",
+      "sizeBytes": 61704135,
+      "sha256": "dcc5a3992a73e153e7ef991cc1663b36e2281b60d88a38cb0bc73ada2b69cf90",
+      "durationSec": 15.189333,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "6825000/227503",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -15.3,
+          "lra_lu": 21.7,
+          "peak_dbfs": -2.1
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_113902.mp4",
+      "sizeBytes": 186099810,
+      "sha256": "5cf60157bff3a3c60eb6fa9886731fd04ef3ac66d57083ae9699a958ce1f07b6",
+      "durationSec": 47.839044,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "64665000/2152757",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -16.2,
+          "lra_lu": 12.3,
+          "peak_dbfs": -2.1
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_114640.mp4",
+      "sizeBytes": 29404363,
+      "sha256": "cb046168c8a0350a3f0c58c9da3e4125d0b8f700f1739b9e63808dff2a1f3560",
+      "durationSec": 7.573333,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "1702500/56747",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -17.3,
+          "lra_lu": 3.8,
+          "peak_dbfs": -3.1
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_114857.mp4",
+      "sizeBytes": 79519869,
+      "sha256": "1f45087f8ebcb60d48071a7a157adeefd4e9de7e80f0ca434665979c3f75de6f",
+      "durationSec": 20.598733,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "1545000/51497",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -18.4,
+          "lra_lu": 6.9,
+          "peak_dbfs": -1.9
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_114957.mp4",
+      "sizeBytes": 45561175,
+      "sha256": "e18b86389354a7da3a4e4acd1b292e99223c53febcd0d74add3b4275853dfb2e",
+      "durationSec": 11.797333,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "10590000/352979",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -17.8,
+          "lra_lu": 7.9,
+          "peak_dbfs": -3.9
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_122036.mp4",
+      "sizeBytes": 59139963,
+      "sha256": "48a077993f8e9ca4d53af563d7b7e79225512272e5427830ada66c6f2ea56372",
+      "durationSec": 15.332378,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "8280000/275983",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -26.6,
+          "lra_lu": 2.5,
+          "peak_dbfs": -8.5
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_122116.mp4",
+      "sizeBytes": 40535184,
+      "sha256": "cd4aacea652f03f51fb6ebfe3b2b661ca38e5e565d76f4ec298069b126cd5377",
+      "durationSec": 10.432689,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "4695000/156491",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -25.3,
+          "lra_lu": 3.0,
+          "peak_dbfs": -8.7
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_122139.mp4",
+      "sizeBytes": 89381431,
+      "sha256": "70c35ed53429739901f6060e35a0e7a286ead6b6b611be18abe3d52460595404",
+      "durationSec": 23.096167,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "4158000/138577",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -24.1,
+          "lra_lu": 5.7,
+          "peak_dbfs": -6.3
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_122726.mp4",
+      "sizeBytes": 42054985,
+      "sha256": "8f9459c78f46e3660a6434790efdf515ab0d0e2764035b263084ad5bca3df710",
+      "durationSec": 10.878956,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "14715000/489553",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -13.8,
+          "lra_lu": 1.8,
+          "peak_dbfs": -1.9
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_122826.mp4",
+      "sizeBytes": 28093187,
+      "sha256": "eb12818a5c2a8ff9267f5ebedc9f39cc5b5a6387d7ecff77b90c9a3568852ada",
+      "durationSec": 7.152767,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "6450000/214583",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -15.7,
+          "lra_lu": 1.4,
+          "peak_dbfs": -2.0
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_123047.mp4",
+      "sizeBytes": 28148879,
+      "sha256": "7c6f2bad40f104627303bd00d4d41a58808221c35845cecc4d6258890992afff",
+      "durationSec": 7.2328,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "271250/9041",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -14.6,
+          "lra_lu": 3.4,
+          "peak_dbfs": -1.9
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_124108.mp4",
+      "sizeBytes": 58799286,
+      "sha256": "6363fe30076e7581b8becc768549745e554c5fc898adf493f4cc8e2bb72acdb6",
+      "durationSec": 15.168844,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "3412500/113767",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -16.6,
+          "lra_lu": 4.9,
+          "peak_dbfs": -1.9
+        }
+      }
+    },
+    {
+      "path": "./assets/video_20260827_124320.mp4",
+      "sizeBytes": 58874190,
+      "sha256": "b31fbd0b8b7460fcdd5123f718f01f3deeddb60a98f261ed6de4f5c28775cc7a",
+      "durationSec": 15.199067,
+      "video": {
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "rFrameRate": "30/1",
+        "avgFrameRate": "4560000/151991",
+        "rotation": -90
+      },
+      "audio": {
+        "codec": "aac",
+        "sampleRate": 48000,
+        "lufs": {
+          "integrated_lufs": -16.2,
+          "lra_lu": 2.2,
+          "peak_dbfs": -1.9
+        }
+      }
+    }
+  ]
+}

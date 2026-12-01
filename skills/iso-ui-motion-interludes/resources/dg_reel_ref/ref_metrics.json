@@ -1,0 +1,24 @@
+{
+  "analyzed_count": 1,
+  "limit_applied": 1,
+  "references": [
+    {
+      "source": "./skills/talking-head-arch-reel/resources/video_references/ig_reels/reel4_DgIEwAjxB4c/reel4_DgIEwAjxB4c.mp4",
+      "slug": "reel4_DgIEwAjxB4c",
+      "file": "./skills/talking-head-arch-reel/resources/video_references/ig_reels/reel4_DgIEwAjxB4c/reel4_DgIEwAjxB4c.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": 25.0,
+      "duration_s": 76.4,
+      "audio_loudness": {
+        "integrated_lufs": -14.2,
+        "lra_lu": 4.5,
+        "true_peak_dbfs": 0.1
+      },
+      "sheets": [
+        "./skills/talking-head-arch-reel/resources/video_references/ig_reels/reel4_DgIEwAjxB4c/ref_analysis/sheets/reel4_DgIEwAjxB4c_hook_0_3s.png",
+        "./skills/talking-head-arch-reel/resources/video_references/ig_reels/reel4_DgIEwAjxB4c/ref_analysis/sheets/reel4_DgIEwAjxB4c_peaks.png"
+      ]
+    }
+  ]
+}

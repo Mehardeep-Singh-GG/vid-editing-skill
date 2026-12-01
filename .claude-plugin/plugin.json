@@ -1,0 +1,11 @@
+{
+  "name": "vid-editing-skill",
+  "version": "2.0.0",
+  "description": "Compiled 3-in-1 agent video production suite: Talking-Head 3-Plane Architectural Reels, Editorial 3D Brand Films, and Procedural Three.js PBR Iso-UI Motion Interludes.",
+  "author": {
+    "name": "Mehardeep Singh",
+    "url": "https://github.com/Mehardeep-Singh-GG"
+  },
+  "repository": "https://github.com/Mehardeep-Singh-GG/vid-editing-skill",
+  "license": "MIT"
+}

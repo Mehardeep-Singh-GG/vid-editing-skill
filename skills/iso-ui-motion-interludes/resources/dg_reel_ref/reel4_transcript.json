@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.cache/hyperframes/whisper/models/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,500"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3500
+			},
+			"text": " In Sochotshi Mahali, you are buying a plot worth 1 crore."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,500",
+				"to": "00:00:07,300"
+			},
+			"offsets": {
+				"from": 3500,
+				"to": 7300
+			},
+			"text": " And the seller is saying that all the documents are clear, I will give you the same."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,300",
+				"to": "00:00:10,800"
+			},
+			"offsets": {
+				"from": 7300,
+				"to": 10800
+			},
+			"text": " Today we are 44 days old, I will teach you real estate."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,800",
+				"to": "00:00:15,500"
+			},
+			"offsets": {
+				"from": 10800,
+				"to": 15500
+			},
+			"text": " And today I will show you 3 websites that are very useful to you."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,500",
+				"to": "00:00:17,900"
+			},
+			"offsets": {
+				"from": 15500,
+				"to": 17900
+			},
+			"text": " First of all, the real owner of the land."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,900",
+				"to": "00:00:23,720"
+			},
+			"offsets": {
+				"from": 17900,
+				"to": 23720
+			},
+			"text": " If you want to know about this, you have to go to the website jamabandhi.punjab.gov."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,720",
+				"to": "00:00:30,720"
+			},
+			"offsets": {
+				"from": 23720,
+				"to": 30720
+			},
+			"text": " The real owner of the property will tell you who the real owner of the property is."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,720",
+				"to": "00:00:34,220"
+			},
+			"offsets": {
+				"from": 30720,
+				"to": 34220
+			},
+			"text": " Second of all, there is no court case on the land."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,220",
+				"to": "00:00:36,220"
+			},
+			"offsets": {
+				"from": 34220,
+				"to": 36220
+			},
+			"text": " I am giving you two websites for that."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,220",
+				"to": "00:00:39,920"
+			},
+			"offsets": {
+				"from": 36220,
+				"to": 39920
+			},
+			"text": " You can go there and check if there is any disputed property."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,920",
+				"to": "00:00:41,420"
+			},
+			"offsets": {
+				"from": 39920,
+				"to": 41420
+			},
+			"text": " If there is any other plot."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,420",
+				"to": "00:00:43,420"
+			},
+			"offsets": {
+				"from": 41420,
+				"to": 43420
+			},
+			"text": " These two websites are your real estate."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,420",
+				"to": "00:00:47,320"
+			},
+			"offsets": {
+				"from": 43420,
+				"to": 47320
+			},
+			"text": " Third of all, you have to find out if there is any loan or mortgage on the property."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,320",
+				"to": "00:00:49,020"
+			},
+			"offsets": {
+				"from": 47320,
+				"to": 49020
+			},
+			"text": " I am giving you a website for that."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,020",
+				"to": "00:00:53,320"
+			},
+			"offsets": {
+				"from": 49020,
+				"to": 53320
+			},
+			"text": " You can also check if there is any loan on this property or not."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,320",
+				"to": "00:00:59,020"
+			},
+			"offsets": {
+				"from": 53320,
+				"to": 59020
+			},
+			"text": " But even if all the records are clear, if you want to check from 3 or 4 websites."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,020",
+				"to": "00:01:02,720"
+			},
+			"offsets": {
+				"from": 59020,
+				"to": 62720
+			},
+			"text": " This doesn't mean that the property is 100% secure."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,720",
+				"to": "00:01:06,120"
+			},
+			"offsets": {
+				"from": 62720,
+				"to": 66120
+			},
+			"text": " I am saying that you should get the property first."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:06,120",
+				"to": "00:01:07,720"
+			},
+			"offsets": {
+				"from": 66120,
+				"to": 67720
+			},
+			"text": " Make sure to do the title verification."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,720",
+				"to": "00:01:12,020"
+			},
+			"offsets": {
+				"from": 67720,
+				"to": 72020
+			},
+			"text": " Because if you want to find out the real owner of the property."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,020",
+				"to": "00:01:14,020"
+			},
+			"offsets": {
+				"from": 72020,
+				"to": 74020
+			},
+			"text": " Then you will have to face some kind of fraud."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:14,020",
+				"to": "00:01:15,720"
+			},
+			"offsets": {
+				"from": 74020,
+				"to": 75720
+			},
+			"text": " You will have to face some kind of loss."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,720",
+				"to": "00:01:16,220"
+			},
+			"offsets": {
+				"from": 75720,
+				"to": 76220
+			},
+			"text": " Thank you."
+		}
+	]
+}

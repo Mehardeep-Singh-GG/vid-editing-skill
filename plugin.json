@@ -1,0 +1,13 @@
+{
+  "name": "vid-editing-skill",
+  "displayName": "Vid Editing Skill — 3-in-1 Editorial 3D, Talking-Head & Iso-UI Video Suite",
+  "version": "2.0.0",
+  "description": "Compiled production video suite uniting 3-plane talking-head architectural reels, editorial 3D brand films (16:9 & 9:16), and procedural Three.js PBR isometric/UI motion interludes — complete with YT/IG/FB contact sheets, audio DSP (-14 LUFS), and React/Three.js kits.",
+  "repository": "https://github.com/Mehardeep-Singh-GG/vid-editing-skill",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Edit my talking-head real-estate takes into a 9:16 reel with rising 3D procedural buildings, UI portal interludes, and -14 LUFS swung lo-fi audio",
+    "Audit my product site and build a 16:9 and 9:16 editorial 3D brand film with silent-plateau voice slicing and Three.js depth layers",
+    "Add DgIEwAjxB4c-style Fullscreen <-> PIP isometric 3D diorama and interactive browser/checklist interludes into a presenter reel"
+  ]
+}
